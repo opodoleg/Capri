@@ -1,0 +1,10 @@
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
